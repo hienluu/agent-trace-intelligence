@@ -1,0 +1,39 @@
+# References and research leads
+
+These links are starting points for the research phase. Current capabilities, specification versions, licensing and foundation status should be verified before formal submission.
+
+## Industry motivation and related products
+
+- [Clay interview](https://www.youtube.com/watch?v=qjPcaZf_plo) — motivating account of long-trace diagnosis and skill improvement. The proposal relies on a supplied paraphrase; the interview transcript and timestamp have not been independently verified.
+- [LangChain: Improving Deep Agents with harness engineering](https://www.langchain.com/blog/improving-deep-agents-with-harness-engineering) (February 17, 2026) — trace-informed harness changes and a shared trace dataset linked in the article.
+- [OpenAI: How enabling two settings tripled our scores on the ARC-AGI-3 benchmark](https://openai.com/index/how-two-settings-tripled-our-arc-agi-3-scores/) (July 29, 2026) — reasoning continuity, compaction and controlled harness comparison.
+- [LangSmith Engine](https://www.langchain.com/langsmith/engine) — related commercial trace intelligence offering.
+- [Phoenix](https://github.com/Arize-ai/phoenix), [Langfuse](https://github.com/langfuse/langfuse), [MLflow](https://github.com/mlflow/mlflow) — observability and evaluation research leads.
+
+## Standards and representations
+
+- [OpenTelemetry](https://opentelemetry.io/)
+- [OpenTelemetry GenAI semantic conventions](https://github.com/open-telemetry/semantic-conventions-genai)
+- [OpenInference](https://github.com/Arize-ai/openinference)
+- [OpenLLMetry](https://github.com/traceloop/openllmetry)
+- [Harbor / ATIF](https://github.com/harbor-framework/harbor)
+
+## Evaluation, experimentation and optimization
+
+- [Terminal-Bench](https://www.tbench.ai/)
+- [ARC-AGI-3](https://arcprize.org/tasks)
+- [Deep Agents](https://github.com/langchain-ai/deepagents)
+- [SWE-bench](https://github.com/SWE-bench/SWE-bench)
+- [Inspect AI](https://github.com/UKGovernmentBEIS/inspect_ai)
+- [DSPy](https://github.com/stanfordnlp/dspy)
+- [GEPA](https://github.com/gepa-ai/gepa)
+
+These are candidate research inputs, not confirmed integrations or a comprehensive survey.
+
+## Community
+
+- [Agentic AI Foundation](https://aaif.io/)
+- [AAIF project proposals](https://github.com/aaif/project-proposals)
+- [AAIF technical committee](https://github.com/aaif/technical-committee)
+
+ATI is an independent proposal. Inclusion of a reference does not imply affiliation or endorsement.
