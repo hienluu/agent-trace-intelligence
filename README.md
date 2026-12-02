@@ -54,13 +54,9 @@ ATI aims to complement existing infrastructure, build on standards such as OpenT
 
 ## Community feedback and collaboration
 
-This project is currently at the proposal and discovery stage. The immediate goal is to validate the problem, identify opportunities to build on existing work, and bring together interested collaborators.
-
-The technical design, implementation roadmap, and governance model will be shaped through research and community input.
-
-- [Detailed project proposal](PROPOSAL.md)
-- [Illustrative use cases](USE_CASES.md)
-- [References and research leads](REFERENCES.md)
+- [Detailed project proposal](./PROPOSAL.md)
+- [Illustrative use cases](./USE_CASES.md)
+- [References and research leads](./REFERENCES.md)
 
 We invite agent developers, platform engineers, researchers, observability providers, and the Agentic AI Foundation (AAIF) community to discuss:
 
