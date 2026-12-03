@@ -6,11 +6,11 @@
 
 ## The opportunity
 
-As AI agents take on increasingly complex tasks, their execution traces capture a wealth of information about agent behavior, failures, and outcomes. Yet much of this information remains underutilized.
+As AI agents take on increasingly complex tasks, their execution traces capture a wealth of real-world experience that can be leveraged to improve agent behavior, reliability, and performance.
 
-Agent observability tells us what happened. The next challenge is to understand why it happened, what should change, and whether those changes actually improve agent behavior.
+The opportunity is to systematically use these traces to investigate complex agent behaviors, build and expand evaluation coverage, and explore alternative execution paths through controlled experimentation.
 
-Agent Trace Intelligence (ATI) aims to turn execution traces into actionable intelligence for continuous agent improvement through analysis, evaluation, and simulation.
+Agent Trace Intelligence (ATI) proposes an open, vendor-neutral intelligence layer that enables these capabilities through three complementary pillars: Analysis, Evaluation, and Simulation.
 
 ## Industry signals
 
