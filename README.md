@@ -10,7 +10,15 @@ As AI agents take on increasingly complex tasks, their execution traces capture 
 
 The opportunity is to systematically use these traces to investigate complex agent behaviors, build and expand evaluation coverage, and explore alternative execution paths through controlled experimentation.
 
-Agent Trace Intelligence (ATI) proposes an open, vendor-neutral intelligence layer that enables these capabilities through three complementary pillars: Analysis, Evaluation, and Simulation.
+Agent Trace Intelligence (ATI) proposes an open, vendor-neutral intelligence layer built around three complementary pillars:
+
+* Analysis: Investigate agent behavior, identify failure patterns, and uncover the underlying causes of undesirable outcomes.
+
+* Evaluation: Turn execution traces into evaluation cases and expand test coverage based on observed agent behavior.
+
+* Simulation: Explore alternative execution paths, test hypotheses, and assess potential improvements through controlled experimentation.
+
+Together, these capabilities enable developers to turn agent execution traces into actionable intelligence for continuous agent improvement.
 
 ## Industry signals
 
