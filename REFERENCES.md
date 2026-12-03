@@ -9,6 +9,11 @@ These links are starting points for the research phase. Current capabilities, sp
 - [OpenAI: How enabling two settings tripled our scores on the ARC-AGI-3 benchmark](https://openai.com/index/how-two-settings-tripled-our-arc-agi-3-scores/) (July 29, 2026) — reasoning continuity, compaction and controlled harness comparison.
 - [LangSmith Engine](https://www.langchain.com/langsmith/engine) — related commercial trace intelligence offering.
 - [Phoenix](https://github.com/Arize-ai/phoenix), [Langfuse](https://github.com/langfuse/langfuse), [MLflow](https://github.com/mlflow/mlflow) — observability and evaluation research leads.
+- Microsoft Foundry — related commercial offering for trace-driven continuous agent improvement.
+  - [Continuous improvement comes to Microsoft Foundry](https://azure.microsoft.com/en-us/blog/continuous-improvement-comes-to-microsoft-foundry/) — continuous agent improvement loop.
+  - [Insights in Foundry Turns Agent Traces into Action](https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/insights-in-foundry-turns-agent-traces-into-action/4559634) — behavioral discovery and failure identification from production traces.
+  - [The agent optimization loop and how we built it in Foundry](https://commandline.microsoft.com/the-agent-optimization-loop-and-how-we-built-it-in-foundry/) — technical approach to trace-driven agent optimization and validation.
+
 
 ## Standards and representations
 

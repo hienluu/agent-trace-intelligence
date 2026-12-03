@@ -36,6 +36,13 @@ In [February 2026](https://www.langchain.com/blog/improving-deep-agents-with-har
 
 In [July 2026](https://openai.com/index/how-two-settings-tripled-our-arc-agi-3-scores/), OpenAI reported that preserving reasoning state and replacing rolling truncation with compaction increased GPT-5.6 Sol's public ARC-AGI-3 score from 13.3% to 38.3%, with roughly one-sixth the output tokens. Scores measure relative human action efficiency, not task completion. Investigation revealed that apparent model limitations could originate in execution configuration. The combined changes do not isolate each setting's effect.
 
+### Microsoft Foundry — Trace-driven continuous agent improvement**
+
+Microsoft Foundry's continuous improvement approach connects production traces, behavioral insights, evaluation, and agent optimization into an iterative improvement loop. Its capabilities for discovering recurring failures, generating evaluation datasets, and validating candidate improvements illustrate the growing industry demand for turning agent execution data into actionable engineering improvements.
+
+This also motivates investigating opportunities for open, interoperable trace intelligence capabilities that can be reused across agent frameworks, observability platforms, and optimization systems.
+
+
 ### Ecosystem opportunity
 
 These examples motivate three capabilities: locating consequential errors, translating observations into candidate interventions, and validating changes experimentally. They do not prove that a new project is necessary; landscape research and community feedback must establish the remaining gap.
