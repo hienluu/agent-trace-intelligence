@@ -6,11 +6,11 @@
 
 ## The opportunity
 
-As AI agents take on longer, more complex tasks in production, their traces capture a growing record of real-world execution experience. Observability tells us what happened. Turning that record into reliable answers about why agents fail, how they can recover, and what changes actually improve them remains an engineering challenge.
+As AI agents take on increasingly complex tasks, their execution traces capture a wealth of information about agent behavior, failures, and outcomes. Yet much of this information remains underutilized.
 
-Consider a sales research agent that misunderstands a qualification criterion, searches too broadly, spends minutes enriching irrelevant candidates, and returns an unsuitable list. A trace analyzer might blame the slow enrichment step, even though the consequential mistake occurred much earlier. Making enrichment faster would not fix the outcome.
+Agent observability tells us what happened. The next challenge is to understand why it happened, what should change, and whether those changes actually improve agent behavior.
 
-This is not merely a trace summarization problem. It is an **investigation, attribution, and experimentation problem**. A [reported example from Clay](REFERENCES.md#industry-motivation-and-related-products) illustrates this need; the scenario above is hypothetical.
+Agent Trace Intelligence (ATI) aims to turn execution traces into actionable intelligence for continuous agent improvement through analysis, evaluation, and simulation.
 
 ## Industry signals
 
