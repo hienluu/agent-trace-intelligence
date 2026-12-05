@@ -42,6 +42,12 @@ Microsoft Foundry's continuous improvement approach connects production traces, 
 
 This also motivates investigating opportunities for open, interoperable trace intelligence capabilities that can be reused across agent frameworks, observability platforms, and optimization systems.
 
+### OpenAI Cookbook: Trace-driven agent harness improvement**
+
+OpenAI demonstrates an agent improvement workflow that combines execution traces, human and model feedback, generated evaluations, and harness-aware diagnosis to produce actionable implementation recommendations. This example illustrates the value of connecting execution evidence with agent configuration and behavioral expectations.
+
+It also motivates investigating reusable capabilities for failure attribution, trace-derived evaluation generation, and controlled experimentation across agent frameworks.
+
 
 ### Ecosystem opportunity
 

@@ -13,6 +13,7 @@ These links are starting points for the research phase. Current capabilities, sp
   - [Continuous improvement comes to Microsoft Foundry](https://azure.microsoft.com/en-us/blog/continuous-improvement-comes-to-microsoft-foundry/) — continuous agent improvement loop.
   - [Insights in Foundry Turns Agent Traces into Action](https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/insights-in-foundry-turns-agent-traces-into-action/4559634) — behavioral discovery and failure identification from production traces.
   - [The agent optimization loop and how we built it in Foundry](https://commandline.microsoft.com/the-agent-optimization-loop-and-how-we-built-it-in-foundry/) — technical approach to trace-driven agent optimization and validation.
+- [OpenAI: Build an Agent Improvement Loop with Traces, Evals, and Codex](https://developers.openai.com/cookbook/examples/agents_sdk/agent_improvement_loop) (May 12, 2026): reference implementation for trace-driven harness diagnosis, feedback-derived evaluations, and agent improvement workflows.  
 
 
 ## Standards and representations
